@@ -13,4 +13,4 @@ embodiedbench.egg-info1
 embodiedbench/envs/eb_habitat/data/
 dockers
 data
-eb_alfred_trajectory_augmented_prior_dataset
+eb_alfred_trajectory_augmented_prior_dataset/
